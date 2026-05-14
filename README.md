@@ -1,0 +1,1 @@
+I have created a CRUD webapp using Django REST framework and i have used GenericViewset type where i have used methods like ListModelMixins,CreateModelMixins,UpdateModelMixins,DestroyModelMixins. I have used this methods using Mixins . Mixins has List,Create,Update,Destory this are work like GET,POST,PUT,DELETE HTTP methods .
